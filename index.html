@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -35,14 +35,20 @@
         </div>
       </div>
 
+      <div id="start-screen" class="start-screen">
+        <div class="start-screen__content">
+          <p>💖 Kinjalllll, Click Anywhere to Enter 💖</p>
+        </div>
+      </div>
+
       <canvas id="pinkboard"></canvas>
 
       <header class="header"></header>
 
       <div class="content">
         <div class="music-control">
-          <audio controls autoplay loop class="music">
-            <source src="./assets/musics/V1.wav" type="audio/wav" />
+          <audio loop class="music">
+            <source src="./assets/musics/sound.mp3" type="audio/mpeg" />
           </audio>
         </div>
         <div class="answer-question">
@@ -76,7 +82,18 @@
         </div>
       </div>
     </div>
+    <script>
+      const music = document.querySelector(".music");
 
+      document.addEventListener(
+        "click",
+        () => {
+          music.play();
+          document.getElementById("start-screen").style.display = "none";
+        },
+        { once: true }
+      );
+    </script>
     <script
       type="text/javascript"
       src="https://code.jquery.com/jquery-3.6.0.min.js"
@@ -86,6 +103,5 @@
     <script src="./assets/js/RequestAnimationFrame.js"></script>
     <script src="./assets/js/heartParticle.js"></script>
     <script src="./assets/js/main.js"></script>
-
   </body>
 </html>
