@@ -50,18 +50,26 @@
     .answer-question {
         display: flex;
         justify-content: center;
+        flex-direction: column;
+        gap: 14px;
+        align-items: center;
+        padding: 8px 0 24px;
     }
     .btn--yes {
-        position: absolute;
-        width: var(--width-btn);
-        left: 30px;
-        top: 100px;
+        position: relative;
+        width: calc(100% - 60px);
+        max-width: var(--width-btn);
+        margin: 12px auto;
+        left: auto;
+        top: auto;
     }
     .btn--no {
-        width: var(--width-btn);
-        position: absolute;
-        top: 280px;
-        left: 30px;
+        width: calc(100% - 60px);
+        max-width: var(--width-btn);
+        position: relative;
+        margin: 12px auto;
+        top: auto;
+        left: auto;
     }
     .message-modal {
         width: 430px;
@@ -82,6 +90,21 @@
     .footer {
         height: 6rem;
         padding: 0;
+    }
+    /* Modal body placement for short mobile viewports */
+    .modal__body {
+        top: 0;
+        padding: 10px;
+    }
+    .message-modal {
+        margin-top: 8px;
+    }
+    .footer-modal .btn-close {
+        display: block;
+        margin: 8px auto 0 auto;
+        width: 160px;
+        max-width: 70%;
+        box-sizing: border-box;
     }
 }
 
@@ -122,5 +145,15 @@
     .footer {
         height: auto;
         padding: 8px 0;
+    }
+    .modal__body {
+        top: 0;
+        padding: 8px;
+    }
+    .footer-modal .btn-close {
+        width: 72%;
+        max-width: 220px;
+        margin: 10px auto 0 auto;
+        display: block;
     }
 }
