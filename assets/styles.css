@@ -7,6 +7,19 @@
   --width-btn: 340px;
 }
 
+/* Fluid typography and safeguards for small viewports */
+.header-name {
+  font-size: clamp(2.2rem, 4vw, 4rem);
+}
+
+.btn {
+  max-width: 100%;
+}
+
+.message-modal {
+  max-width: 90vw;
+}
+
 /* reset css */
 * {
   margin: 0;
