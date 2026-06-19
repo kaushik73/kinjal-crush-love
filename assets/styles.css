@@ -206,6 +206,7 @@ canvas {
   background-color: #419D78;
   width: 540px;
   border-radius: 5px;
+  margin-top: 10px;
 }
 
 .heading-name {
@@ -309,4 +310,9 @@ canvas {
   to {
     transform: rotate(360deg);
   }
+}
+
+
+ul {
+  list-style-type: none;
 }
