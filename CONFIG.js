@@ -1,7 +1,7 @@
 const CONFIGDATA = {
   titleHeader: "Be my GF!",
   descriptionHeader:
-    "desc hrasder new",
+    "desc hrasder 1 new",
   buttonYes: "YES",
   buttonNo: "NO",
   titleModar: "Letter.",
